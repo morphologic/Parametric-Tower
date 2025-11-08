@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #05070f;
+  color: #f4f4f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #11162c 0%, #04050b 60%);
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+#tower-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.lil-gui.root {
+  --background-color: rgba(6, 8, 18, 0.9);
+  --text-color: #d7def0;
+  --widget-color: rgba(27, 33, 57, 0.9);
+  --hover-color: rgba(43, 50, 79, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.gui-gradient-preview {
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  margin-top: 0.35rem;
+  background-image: linear-gradient(90deg, var(--start), var(--end));
+}
